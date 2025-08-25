@@ -1,0 +1,41 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0 Times New Roman;}{\f1 Courier New;}}
+\fs24
+\pard\qc\b Corner Grocer - Frequency Analyzer\par
+\pard\qc Author: Connor McDonald Date: 2025-08-18\par
+\pard\qc\i One-page Design \& Functionality Summary\i0\b0\par
+
+\pard\sa200\sl480\slmult1
+\ul Overview\ulnone\par
+This console application reads the daily purchase log from \b CS210_Project_Three_Input_File.txt\b0, builds a frequency table of items, writes a backup file named \b frequency.dat\b0 at startup, and provides an interactive menu to query counts, list all items, and print a text-based histogram.
+
+\ul Design\ulnone\par
+The core logic is encapsulated in a single class \b ItemTracker\b0 with public methods for loading data, writing the backup file, querying a single item's frequency, returning the full frequency list, and printing formatted outputs. Internally, a \b std::map<std::string,int>\b0 stores frequencies (alphabetically ordered by key). The \b Normalize\b0 helper provides case-insensitive matching by lowercasing and trimming tokens.
+
+\ul Key Files\ulnone\par
+- \b ItemTracker.h\b0 and \b ItemTracker.cpp\b0 implement the class.\par
+- \b main.cpp\b0 drives the interactive menu and input validation.\par
+- \b frequency.dat\b0 is generated automatically at startup.\par
+
+\ul Input Validation\ulnone\par
+The menu uses a safe integer reader that clears error flags and ignores extra input until a clean value 1--4 is entered. Querying an item treats input case-insensitively and returns 0 for unknown items.
+
+\ul Screenshots (Console Samples)\ulnone\par
+{\f1
+> Menu Option 2: Item Frequencies\par
+bananas 3\par
+onions 2\par
+potatoes 3\par
+pumpkins 3\par
+\par
+> Menu Option 3: Histogram\par
+bananas ***\par
+onions **\par
+potatoes ***\par
+pumpkins ***\par
+}\f0\par
+
+\ul Build \& Run Notes\ulnone\par
+Set the active working directory so the executable can find \b CS210_Project_Three_Input_File.txt\b0. Build with C++17 or later. Place the data file next to the executable when running from Visual Studio (Debugging->Working Directory) or copy it to the output folder.
+\par
+}

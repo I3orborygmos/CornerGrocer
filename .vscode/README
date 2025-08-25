@@ -1,0 +1,19 @@
+Corner Grocer Project Documentation
+
+Summarize the project and what problem it was solving.
+This project was about building a grocery item tracker for Corner Grocer. The program reads a file of items purchased throughout the day and helps track how many times each item was bought. This helps the store figure out which items are most popular so they can organize the produce section more effectively.
+
+What did you do particularly well?
+I think I did a good job structuring the code to make it clear and easy to follow. The menu system works smoothly, and the way the data is stored in a map makes looking things up very fast. I also made sure to comment the code so someone else can read it without getting lost.
+
+Where could you enhance your code? How would these improvements make your code more efficient, secure, and so on?
+One area I could improve is adding stronger input validation. Right now, if a user types in something unexpected, the program might not handle it perfectly. Adding better error handling would make the program more secure and user-friendly. I could also add color or formatting to the histogram to make the output easier to read.
+
+Which pieces of the code did you find most challenging to write, and how did you overcome this? What tools or resources are you adding to your support network?
+The most challenging part was figuring out how to use a map to store the items and their frequencies. At first, I wasn’t sure how to update the counts properly. I went back to examples in the textbook and did some extra practice until I understood it. I also relied on online documentation for C++ maps, which was a big help.
+
+What skills from this project will be particularly transferable to other projects or course work?
+The biggest skill I’ll carry forward is working with classes and maps. These are useful in almost every C++ program, and I feel more confident using them now. I also learned how to write output files, which is something I can use in other projects where saving data is important.
+
+How did you make this program maintainable, readable, and adaptable?
+I made the program maintainable by keeping the code organized into a class and using clear variable names. The comments explain what each section does, which helps anyone reading it later. The program is also adaptable—if the store wanted to track new data or change the way the histogram looks, it would be easy to add those features without rewriting everything.
